@@ -15,4 +15,4 @@ Interface Consistency: All components (basic coffee and additions) should share 
 
 # UML Diagram
 
-insert img here
+![alt text](DecoratorPattern.png)
